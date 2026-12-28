@@ -34,7 +34,7 @@ I co-lead the Research IT Computation and Data in Research (CaDiR) [UoM UK Bioba
 
 ### Selected Publications
 
-[Full publication list \>\>](/Publications.html)
+[Full publication list \>\>](Publications.qmd)
 
 -   [**Glucocorticoid-dependence and independence of the circadian liver transcriptome**](https://www.nature.com/articles/s44323-025-00068-8){target="_blank"} *Robert J. Maidstone*, A. Louise Hunter, Mudassar Iqbal, Nicola Begley, Matthew Baxter, Andrew S.I. Loudon, Magnus Rattray and David W. Ray - NPJ Biological Timing and Sleep, 2026.
 
